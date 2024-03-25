@@ -1,6 +1,8 @@
 # bSDD Revit plugin wiki
 Welcome to the bSDD-Revit-plugin wiki!
 
+Check out this demo video on [Youtube](https://www.youtube.com/watch?v=4aD8b5rsQug&t=7s&ab_channel=StijnvanSchaijk)
+
 ## User interface
 ### bSDD toolbar
 ![Revit bSDD toolbar screenshot](https://github.com/buildingsmart-community/bSDD-Revit-plugin/blob/main/BsddRevitPlugin.Resources/Images/Screenshots/revit-bsdd-toolbar.jpg)
